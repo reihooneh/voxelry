@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' __API__; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Voxelry — medical imaging physics, fifteen instruments</title>
+<meta name="description" content="Fifteen tested tools for the physics of medical images: CT reconstruction, MRI, ultrasound, nuclear medicine and image quality, on one Go engine.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <a class="brand" href="#/" aria-label="Voxelry home"><span class="brand-mark" aria-hidden="true"></span>Voxelry</a>
+  <nav class="topnav" aria-label="Main">
+    <a href="#/">Index</a>
+    <a href="#/methods">Methods</a>
+    <a href="#/study">Reader study</a>
+  </nav>
+  <label class="search">
+    <span class="sr">Search all tools</span>
+    <input id="search" type="search" placeholder="Search 15 tools" autocomplete="off" spellcheck="false" maxlength="60">
+  </label>
+  <div id="search-results" class="search-results" role="listbox" hidden></div>
+</header>
+<main id="main" tabindex="-1">
+  <p class="loading">Loading the engine…</p>
+</main>
+<footer class="foot">
+  <div class="foot-grid">
+    <p><strong>Voxelry</strong> — open physics of medical images. Teaching and research tool; not for clinical decisions.</p>
+    <p>Engine: Go → WebAssembly in your browser. API: <span id="api-status" class="api-status" data-state="idle">not contacted</span></p>
+    <p>MIT licence · <a href="https://github.com/reihooneh/voxelry">Source</a> · Reihaneh Rahmati, 2026</p>
+  </div>
+</footer>
+<noscript><p class="noscript">Voxelry needs JavaScript and WebAssembly to run its engine.</p></noscript>
+</body>
+</html>
