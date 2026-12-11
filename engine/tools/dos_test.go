@@ -10,8 +10,8 @@ import (
 // The largest valid input of every tool must finish quickly on one core at
 // server limits (Render's free CPU is slower, so the budget here is strict).
 func TestLargestValidInputsAreBounded(t *testing.T) {
-	if testing.Short() {
-		t.Skip("slow")
+	if testing.Short() || raceEnabled {
+		t.Skip("timing test: run without -race (CI runs it in a separate step)")
 	}
 	for _, tool := range core.All() {
 		raw := map[string]string{}
