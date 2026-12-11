@@ -1,0 +1,8 @@
+/dist/
+/node_modules/
+/bin/
+/test-results/
+/playwright-report/
+*.wasm
+.DS_Store
+coverage.out
