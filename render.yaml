@@ -1,0 +1,17 @@
+# Render Blueprint for the Voxelry API (free plan, no paid resources).
+# The service is stateless apart from in-memory reader-study rooms, which the
+# organiser can export and re-import, so restarts and idle sleeps are safe.
+services:
+  - type: web
+    name: voxelry-api
+    runtime: go
+    plan: free
+    region: singapore
+    branch: main
+    autoDeploy: true
+    buildCommand: go build -trimpath -ldflags="-s -w" -o bin/voxelry-api ./cmd/api
+    startCommand: ./bin/voxelry-api
+    healthCheckPath: /healthz
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://reihooneh.github.io

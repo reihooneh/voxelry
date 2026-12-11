@@ -1,0 +1,20 @@
+{
+  "name": "voxelry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fifteen medical imaging physics tools on one Go engine (WebAssembly in the browser, native on the API).",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test:unit": "node --test web/js/*.test.js",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@fontsource/geist-mono": "5.2.5",
+    "@fontsource/inter-tight": "5.2.5",
+    "@playwright/test": "1.63.0",
+    "three": "0.170.0"
+  }
+}
